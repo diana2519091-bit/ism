@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Пожелания</title>
+    <style>
+        body { font-family: 'Courier New', monospace; text-align: center; padding: 50px; background: #f5f5f5; }
+        #oracleText { font-size: 24px; margin: 40px; min-height: 100px; color: #333; }
+        button { padding: 15px 30px; font-size: 18px; background: black; color: white; border: none; cursor: pointer; }
+        button:hover { background: #444; }
+    </style>
+</head>
+<body>
+    <h1>🔮 ОРАКУЛ 3000 🔮</h1>
+    <div id="oracleText">Нажми кнопку. Узнай судьбу.</div>
+    <button onclick="askOracle()">Спросить оракула</button>
+
+    <script>
+        const prophecies = [
+            "Чтобы твои УП всегда были топовыми",
+            "Твой стиль в выборе носков выше всяких похвал.",
+            "Ответ на главный вопрос — в третьей чашке кофе.",
+            "Вселенная говорит: да, но только после 20:00.",
+            "Твоя аура сегодня цвета выгоревшего джинса. Это модно.",
+            "Главная опасность дня — слишком вкусный круассан.",
+            "Решение есть. Оно в левом кармане.",
+            "Твоя суперсила сегодня — умение молчать в нужный момент.",
+            "На ужин предпочтительна еда оранжевого цвета."
+        ];
+        function askOracle() {
+            const randomIndex = Math.floor(Math.random() * prophecies.length);
+            document.getElementById('oracleText').innerText = prophecies[randomIndex];
+        }
+    </script>
+</body>
+</html>
